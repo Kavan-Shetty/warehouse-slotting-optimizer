@@ -1,0 +1,101 @@
+sku_id,sku_name,picks_per_week,weight_kg,category
+SKU054,Product 54,500,10.37,beverages
+SKU091,Product 91,500,8.73,frozen
+SKU061,Product 61,500,19.26,frozen
+SKU053,Product 53,306,19.52,frozen
+SKU072,Product 72,249,19.1,beverages
+SKU097,Product 97,137,12.55,dry goods
+SKU059,Product 59,118,1.66,dry goods
+SKU042,Product 42,117,2.63,frozen
+SKU047,Product 47,86,1.8,beverages
+SKU034,Product 34,78,9.37,beverages
+SKU004,Product 4,35,18.73,packaging
+SKU024,Product 24,34,15.99,beverages
+SKU075,Product 75,29,12.27,frozen
+SKU046,Product 46,25,12.5,packaging
+SKU092,Product 92,23,8.03,beverages
+SKU037,Product 37,19,11.86,dry goods
+SKU030,Product 30,19,7.57,dry goods
+SKU028,Product 28,19,17.81,beverages
+SKU036,Product 36,17,5.8,frozen
+SKU000,Product 0,13,17.04,beverages
+SKU086,Product 86,12,9.54,dry goods
+SKU071,Product 71,10,5.67,beverages
+SKU015,Product 15,10,14.08,packaging
+SKU068,Product 68,9,11.03,beverages
+SKU085,Product 85,8,14.1,frozen
+SKU088,Product 88,8,9.88,beverages
+SKU064,Product 64,7,8.24,packaging
+SKU096,Product 96,7,7.55,beverages
+SKU070,Product 70,7,13.24,dry goods
+SKU079,Product 79,7,15.18,packaging
+SKU081,Product 81,6,2.41,beverages
+SKU011,Product 11,6,10.41,packaging
+SKU012,Product 12,6,17.56,frozen
+SKU008,Product 8,6,12.34,beverages
+SKU057,Product 57,6,5.49,dry goods
+SKU093,Product 93,5,12.36,frozen
+SKU076,Product 76,4,8.45,beverages
+SKU020,Product 20,4,17.35,beverages
+SKU069,Product 69,4,14.32,packaging
+SKU038,Product 38,4,0.71,dry goods
+SKU084,Product 84,4,17.12,packaging
+SKU007,Product 7,3,2.03,dry goods
+SKU055,Product 55,3,6.53,frozen
+SKU063,Product 63,2,13.95,packaging
+SKU041,Product 41,2,7.27,dry goods
+SKU043,Product 43,2,10.49,frozen
+SKU087,Product 87,2,2.05,packaging
+SKU099,Product 99,2,17.14,beverages
+SKU073,Product 73,2,14.78,packaging
+SKU078,Product 78,2,7.18,packaging
+SKU066,Product 66,2,3.21,beverages
+SKU051,Product 51,2,12.78,dry goods
+SKU048,Product 48,2,1.13,dry goods
+SKU014,Product 14,2,13.97,packaging
+SKU023,Product 23,2,10.08,frozen
+SKU019,Product 19,2,16.22,beverages
+SKU031,Product 31,2,1.97,frozen
+SKU006,Product 6,2,11.44,frozen
+SKU033,Product 33,2,0.82,beverages
+SKU032,Product 32,2,11.61,packaging
+SKU001,Product 1,1,6.41,beverages
+SKU010,Product 10,1,2.89,packaging
+SKU005,Product 5,1,13.95,packaging
+SKU009,Product 9,1,19.8,packaging
+SKU017,Product 17,1,5.94,frozen
+SKU016,Product 16,1,7.25,dry goods
+SKU002,Product 2,1,3.47,packaging
+SKU003,Product 3,1,11.18,packaging
+SKU035,Product 35,1,10.9,packaging
+SKU029,Product 29,1,6.83,packaging
+SKU026,Product 26,1,14.07,frozen
+SKU021,Product 21,1,18.27,beverages
+SKU022,Product 22,1,10.28,frozen
+SKU025,Product 25,1,13.03,packaging
+SKU027,Product 27,1,15.94,beverages
+SKU018,Product 18,1,16.21,packaging
+SKU013,Product 13,1,14.84,packaging
+SKU044,Product 44,1,15.42,beverages
+SKU040,Product 40,1,16.47,frozen
+SKU039,Product 39,1,0.84,beverages
+SKU049,Product 49,1,10.67,dry goods
+SKU045,Product 45,1,4.39,dry goods
+SKU058,Product 58,1,8.84,beverages
+SKU050,Product 50,1,10.86,dry goods
+SKU067,Product 67,1,5.08,beverages
+SKU065,Product 65,1,3.55,beverages
+SKU060,Product 60,1,0.6,beverages
+SKU062,Product 62,1,16.74,beverages
+SKU056,Product 56,1,15.92,packaging
+SKU052,Product 52,1,14.55,dry goods
+SKU074,Product 74,1,11.13,packaging
+SKU077,Product 77,1,5.03,frozen
+SKU083,Product 83,1,0.91,packaging
+SKU082,Product 82,1,1.02,frozen
+SKU080,Product 80,1,0.39,dry goods
+SKU089,Product 89,1,9.52,packaging
+SKU090,Product 90,1,3.55,beverages
+SKU094,Product 94,1,12.74,beverages
+SKU095,Product 95,1,1.0,frozen
+SKU098,Product 98,1,10.11,beverages
